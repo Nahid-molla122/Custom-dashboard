@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <div class="header-left">
+                <div class="logo">
+                    <div class="icon-container">
+                        <i class="fas fa-bar-chart"></i>
+                    </div>
+                    <span>Dashboard</span>
+                </div>
+
+            </div>
+
+            <div class="header-right">
+                <a href="" class="icon">
+                    <i class="fas fa-bars"></i>
+                </a>
+                <a href="" class="icon">
+                    <i class="fas fa-bell"></i>
+                </a>
+                <a href="" class="icon">
+                    <i class="fas fa-cog"></i>
+                </a>
+                <img src="./images/young-bearded-man-with-striped-shirt.jpg" alt="profile-pic">
+
+            </div>
+
+        </header>
+
+        <div class="content-area">
+            <aside class="sidebar ">
+                <ul class="links">
+                    <li><a href="#" class="first-link">
+                            <i class="fas fa-plus-circle"></i>
+                            <span>Add Product</span>
+                        </a>
+                    </li>
+                    <li><a href="#">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li><a href="#">
+                            <i class="fas fa-users"></i>
+                            <span>Users</span>
+                        </a>
+                    </li>
+                    <li><a href="#">
+                            <i class="fas fa-user-shield"></i>
+                            <span>Admins</span>
+                        </a>
+                    </li>
+                    <li><a href="#">
+                            <i class="fas fa-box"></i>
+                            <span>Products</span>
+                        </a>
+                    </li>
+                    <li><a href="#">
+                            <i class="fas fa-history"></i>
+                            <span>History</span>
+                        </a>
+                    </li>
+
+                </ul>
+
+                <ul class="links">
+                    <li><a href="#">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Help</span>
+                        </a>
+                    </li>
+                    <li><a href="#">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </aside>
+            <main class="main-content">
+                <div class="stats-container">
+                    <div class="stat">
+                        <div class="icon-container">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div>
+                            <h3>3,555</h3>
+                            <p>Total Users</p>
+                        </div>
+
+                    </div>
+
+                    <div class="stat">
+                        <div class="icon-container">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <div>
+                            <h3>35</h3>
+                            <p>Total Admins</p>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="icon-container">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <div>
+                            <h3>7,555</h3>
+                            <p>Total Products</p>
+                        </div>
+                    </div>
+
+
+                    <div class="stat">
+                        <div class="icon-container">
+                            <i class="fas fa-dollar"></i>
+                        </div>
+                        <div>
+                            <h3>3,500</h3>
+                            <p>Total Profit</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="table-section">
+                    <h2>Recent Orders</h2>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Product</th>
+                                    <th>Customer</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>Apple iPhone 12</td>
+                                    <td>John Doe</td>
+                                    <td>2024-06-01</td>
+                                    <td><span class="completed status">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>Samsung Galaxy S21</td>
+                                    <td>Jane Smith</td>
+                                    <td>2024-06-02</td>
+                                    <td><span class="pending status">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>Google Pixel 6</td>
+                                    <td>Mike Johnson</td>
+                                    <td>2024-06-03</td>
+                                    <td><span class="completed status">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>4</td>
+                                    <td>OnePlus 9</td>
+                                    <td>Emily Davis</td>
+                                    <td>2024-06-04</td>
+                                    <td><span class="canceled status">Canceled</span></td>
+                                </tr>
+                                <tr>
+                                    <td>5</td>
+                                    <td>Sony Xperia 5 II</td>
+                                    <td>Chris Brown</td>
+                                    <td>2024-06-05</td>
+                                    <td><span class="pending status">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td>6</td>
+                                    <td>Huawei P40 Pro</td>
+                                    <td>Sarah Wilson</td>
+                                    <td>2024-06-06</td>
+                                    <td><span class="completed status">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>7</td>
+                                    <td>Xiaomi Mi 11</td>
+                                    <td>Tom Anderson</td>
+                                    <td>2024-06-07</td>
+                                    <td><span class="pending status">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td>8</td>
+                                    <td>iPhone 13 Pro</td>
+                                    <td>Lisa Chen</td>
+                                    <td>2024-06-08</td>
+                                    <td><span class="canceled status">Canceled</span></td>
+                                </tr>
+                                <tr>
+                                    <td>9</td>
+                                    <td>Samsung Note 20</td>
+                                    <td>Mark Taylor</td>
+                                    <td>2024-06-09</td>
+                                    <td><span class="completed status">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>10</td>
+                                    <td>Google Pixel 7</td>
+                                    <td>Emma White</td>
+                                    <td>2024-06-10</td>
+                                    <td><span class="pending status">Pending</span></td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </main>
+
+        </div>
+    </div>
+
+    <script>
+        const sidebar = document.querySelector('.sidebar');
+        const toggleButton = document.querySelector('.header-right .icon:first-child');
+
+        toggleButton.addEventListener('click', (e) => {
+            e.preventDefault();
+            sidebar.classList.toggle('active');
+        });
+    </script>
+
+
+</body>
+
+</html>
